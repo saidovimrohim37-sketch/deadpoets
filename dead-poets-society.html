@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Общество мёртвых поэтов</title>
+<meta name="claude:search" content="Сайт школьного литературно-творческого общества «Общество мёртвых поэтов» (The Dead Poets Society) для учащихся 6–11 классов. Содержит программу из 36 встреч, подразделения, журнал, комикс, фестиваль, библиотеку и кодекс участника. Стиль Dark Academia: бордовый, золото, старая бумага.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120b0c;--bg2:#1c1012;--card:#241517;--ink:#efe3c9;--mute:#a89a82;--wine:#7a1f2b;--gold:#c9a24b;--line:#3a2527;--hi:#e9c776;
+--serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--sans:'PT Sans',system-ui,Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f1e8d3;--bg2:#e8dcc0;--card:#f8f1df;--ink:#2a1a1c;--mute:#6b5a48;--wine:#7a1f2b;--gold:#8c6a1c;--line:#cdbd9a;--hi:#7a1f2b}}
+:root[data-theme="light"]{--bg:#f1e8d3;--bg2:#e8dcc0;--card:#f8f1df;--ink:#2a1a1c;--mute:#6b5a48;--wine:#7a1f2b;--gold:#8c6a1c;--line:#cdbd9a;--hi:#7a1f2b}
+:root[data-theme="dark"]{--bg:#120b0c;--bg2:#1c1012;--card:#241517;--ink:#efe3c9;--mute:#a89a82;--wine:#7a1f2b;--gold:#c9a24b;--line:#3a2527;--hi:#e9c776}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px));height:100%}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 var(--sans);min-height:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.1;margin:0}
+a{color:var(--hi)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:6px;padding:8px 16px;overflow-x:auto;white-space:nowrap}
+nav b{font-family:var(--serif);font-size:1.25rem;margin-right:auto;color:var(--hi);padding-right:12px}
+nav a{text-decoration:none;color:var(--mute);padding:6px 10px;font-size:.95rem;border-radius:3px}
+nav a:hover{color:var(--ink);background:var(--bg2)}
+#th{background:none;border:1px solid var(--line);color:var(--ink);padding:5px 10px;cursor:pointer;font:inherit;border-radius:3px}
+section{padding:88px 20px;border-bottom:1px solid var(--line)}
+.w{max-width:1040px;margin:0 auto}
+h2{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:12px}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 40px}
+.hero{min-height:92vh;display:flex;align-items:center;text-align:center;background:radial-gradient(ellipse at 50% 30%,#4a1420 0,var(--bg) 62%);position:relative;overflow:hidden}
+.hero .w{position:relative}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 38px,rgba(201,162,75,.045) 38px 39px),repeating-linear-gradient(-45deg,transparent 0 38px,rgba(201,162,75,.045) 38px 39px);pointer-events:none}
+.hero h1{font-size:clamp(3rem,10vw,7.5rem);letter-spacing:.01em;margin:14px 0 6px;color:#efe3c9}
+:root[data-theme="light"] .hero h1{color:#efe3c9}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .hero{background:radial-gradient(ellipse at 50% 30%,#7a1f2b 0,#3a0f16 70%);color:#efe3c9}}
+.sym{width:92px;height:92px;margin:0 auto}
+.dialog{margin:34px auto 12px;max-width:520px;font-family:var(--serif);font-size:clamp(1.4rem,3vw,2rem)}
+.dialog p{margin:4px 0;opacity:0;animation:rv .9s forwards}
+.dialog .k{color:#c9a24b;font-style:italic;animation-delay:.4s}
+.dialog .m{color:#efe3c9;animation-delay:1.9s}
+@keyframes rv{from{opacity:0;letter-spacing:.2em}to{opacity:1;letter-spacing:0}}
+.motto{color:#c9bda3;margin-top:24px;font-style:italic;font-family:var(--serif);font-size:1.25rem}
+.btns{margin-top:34px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border:1px solid var(--gold);background:none;color:#efe3c9;text-decoration:none;font:700 1rem var(--sans);cursor:pointer;border-radius:2px}
+.btn.f{background:var(--gold);color:#1a0d0f}
+.btn:hover{filter:brightness(1.15)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);padding:22px;border-radius:2px}
+.card h3{font-size:1.6rem;color:var(--hi);margin-bottom:6px}
+.card p{margin:0;color:var(--mute);font-size:.98rem}
+.pr{border-top:3px solid var(--wine)}
+.pr h3 span{display:block;font-size:.95rem;font-family:var(--sans);color:var(--mute);font-weight:400}
+.qbox{background:var(--wine);color:#efe3c9;padding:36px;margin-top:40px;text-align:center}
+.qbox p{font-family:var(--serif);font-size:clamp(1.5rem,3.4vw,2.3rem);margin:0 0 18px;min-height:2.4em}
+.dv{width:100%;text-align:left;background:var(--card);border:1px solid var(--line);color:var(--ink);padding:18px 20px;cursor:pointer;font:inherit;display:block}
+.dv[aria-expanded="true"]{border-color:var(--gold)}
+.dv strong{font-family:var(--serif);font-size:1.5rem;color:var(--hi);display:block}
+.dv small{color:var(--mute)}
+.dvb{display:none;background:var(--bg2);padding:14px 20px;border:1px solid var(--line);border-top:0;color:var(--mute);font-size:.98rem}
+.dvb.o{display:block}
+.dvb b{color:var(--ink)}
+.bar{display:flex;height:64px;border:1px solid var(--line);margin-top:10px}
+.bar button{border:0;border-right:1px solid var(--bg);color:#efe3c9;cursor:pointer;font:700 .8rem var(--sans);padding:2px;min-width:0}
+.bar button[aria-pressed="true"]{outline:2px solid var(--gold);outline-offset:-3px}
+#st{background:var(--card);padding:20px;border:1px solid var(--line);margin-top:12px;min-height:96px}
+#st h3{color:var(--hi);font-size:1.6rem}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tabs button{background:none;color:var(--ink);border:1px solid var(--line);padding:10px 16px;cursor:pointer;font:inherit}
+.tabs button[aria-selected="true"]{background:var(--wine);border-color:var(--gold);color:#efe3c9}
+.mt{border:1px solid var(--line);background:var(--card);margin-bottom:8px}
+.mt summary{cursor:pointer;padding:14px 18px;font-family:var(--serif);font-size:1.35rem;list-style:none;display:flex;gap:14px}
+.mt summary::-webkit-details-marker{display:none}
+.mt summary i{color:var(--gold);font-style:normal;min-width:2ch}
+.mt div{padding:0 18px 16px 18px;color:var(--mute);font-size:.98rem}
+.mt div p{margin:6px 0}
+.tl{border-left:2px solid var(--gold);margin-left:8px}
+.tl div{padding:0 0 22px 24px;position:relative}
+.tl div::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;background:var(--wine);border:2px solid var(--gold);border-radius:50%}
+.tl h3{font-size:1.5rem}.tl span{color:var(--gold)}.tl p{margin:2px 0 0;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
+.chips button{background:none;border:1px solid var(--line);color:var(--ink);padding:6px 14px;border-radius:30px;cursor:pointer;font:inherit}
+.chips button[aria-pressed="true"]{background:var(--gold);color:#1a0d0f}
+.art{display:flex;gap:14px}
+.art i{flex:0 0 58px;height:58px;background:linear-gradient(135deg,var(--wine),#1a0d0f);border:1px solid var(--gold);display:grid;place-items:center;font:700 1.4rem var(--serif);color:var(--hi);font-style:normal}
+.warn{border-left:4px solid var(--gold);background:var(--bg2);padding:14px 18px;margin:20px 0;color:var(--mute)}
+.mission{background:#e9dcbc;color:#2a1a1c;padding:34px;max-width:640px;margin:0 auto;border:1px solid #b9a273;box-shadow:6px 6px 0 var(--wine);transform:rotate(-.6deg)}
+.mission h3{font-size:1.9rem;color:#7a1f2b;margin-bottom:10px}
+.mission p{margin:8px 0}
+.code li{margin:10px 0}
+.pledge{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.1rem);text-align:center;margin:40px auto 0;max-width:30ch;color:var(--hi);font-style:italic}
+form{display:grid;gap:14px;max-width:560px}
+label{display:grid;gap:4px;color:var(--mute);font-size:.95rem}
+input,select,textarea{background:var(--card);color:var(--ink);border:1px solid var(--line);padding:11px;font:inherit;border-radius:2px}
+.ok{display:none;background:var(--wine);color:#efe3c9;padding:18px;margin-top:14px}
+footer{padding:44px 20px;text-align:center;color:var(--mute);font-size:.92rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dialog p{animation:none;opacity:1}}
+@media(max-width:600px){section{padding:60px 16px}.bar button{font-size:.62rem}}
+</style>
+</head>
+<body>
+<nav aria-label="Разделы"><b>ОМП</b><a href="#about">О нас</a><a href="#divisions">Подразделения</a><a href="#meeting">Собрание</a><a href="#program">Программа</a><a href="#products">Продукты</a><a href="#events">События</a><a href="#library">Библиотека</a><a href="#code">Кодекс</a><a href="#join">Вступить</a><button id="th" aria-label="Сменить тему">◐</button></nav>
+
+<header class="hero"><div class="w">
+<svg class="sym" viewBox="0 0 100 100" fill="none" stroke="#c9a24b" stroke-width="2.5" aria-hidden="true"><path d="M8 62c14-8 28-8 42 0 14-8 28-8 42 0V84c-14-8-28-8-42 0-14-8-28-8-42 0z"/><path d="M50 62v22"/><path d="M62 10c-14 8-22 20-24 36l8-6 4 4c6-10 12-20 12-34z" fill="#7a1f2b"/><path d="M50 4l2.2 5 5.4.6-4 3.6 1.2 5.3-4.8-2.8-4.8 2.8 1.2-5.3-4-3.6 5.4-.6z" fill="#c9a24b" stroke="none"/></svg>
+<h1>Общество мёртвых поэтов</h1>
+<div style="font-family:var(--serif);font-size:1.4rem;color:#c9bda3">The Dead Poets Society · школьное литературно-творческое общество</div>
+<div class="dialog"><p class="k">Хранитель: Что мы ищем?</p><p class="m">Участники: Собственный голос.</p></div>
+<div class="motto">Мы читаем, чтобы мыслить. Мы мыслим, чтобы творить. Мы творим, чтобы менять мир.</div>
+<div class="btns"><a class="btn f" href="#join">Подать заявку</a><a class="btn" href="#program">Посмотреть программу</a></div>
+</div></header>
+
+<section id="about"><div class="w">
+<h2>Читать, мыслить, создавать</h2>
+<p class="lead">Школьное сообщество для учеников 6–11 классов. Одна встреча в неделю, 75 минут. Читаем, спорим, пишем, рисуем, играем в театре, выпускаем журнал и комикс. Опыт и оценки не нужны.</p>
+<div class="grid">
+<div class="card pr"><h3>THINK<span>мыслить</span></h3><p>Задавать вопросы, проверять информацию, рассматривать разные точки зрения.</p></div>
+<div class="card pr"><h3>CREATE<span>создавать</span></h3><p>Превращать идеи в тексты, рисунки, спектакли и цифровые работы.</p></div>
+<div class="card pr"><h3>DISCOVER<span>познавать</span></h3><p>Исследовать литературу, культуру, общество и внутренний мир человека.</p></div>
+<div class="card pr"><h3>CARE<span>заботиться</span></h3><p>Уважение, эмпатия, взаимопомощь и ответственность.</p></div>
+<div class="card pr"><h3>SHARE<span>делиться</span></h3><p>Публиковать работы и поддерживать творчество других.</p></div>
+</div>
+<div class="qbox"><p id="qt">Вопрос недели появится здесь.</p><button class="btn" id="qb">Получить вопрос недели</button></div>
+</div></section>
+
+<section id="divisions"><div class="w">
+<h2>Шесть подразделений</h2>
+<p class="lead">Закрытых групп нет. Можно пробовать разные направления и работать в нескольких сразу. Нажмите на карточку, чтобы увидеть подробности.</p>
+<div id="dvs" style="display:grid;gap:0"></div>
+</div></section>
+
+<section id="meeting"><div class="w">
+<h2>Одно собрание, 75 минут</h2>
+<p class="lead">Каждая встреча построена одинаково: вопрос, чтение, спор, практика. Нажмите на этап.</p>
+<div class="bar" id="bar" role="group" aria-label="Этапы собрания"></div>
+<div id="st" aria-live="polite"></div>
+</div></section>
+
+<section id="program"><div class="w">
+<h2>36 встреч за год</h2>
+<p class="lead">Четыре сезона. Материалы рекомендательные: руководитель выбирает их по возрасту, языку и правилам школы.</p>
+<div class="tabs" id="tabs" role="tablist"></div>
+<div id="ml"></div>
+<div class="warn">Перед показом любого фильма или фрагмента педагог сам его просматривает и проверяет возрастную уместность. Произведения с пометой «старшая группа» не предлагаются всем подряд.</div>
+</div></section>
+
+<section id="products"><div class="w">
+<h2>Что мы создаём</h2>
+<p class="lead">Результаты работы общества видны всей школе.</p>
+<div class="grid">
+<div class="card"><h3>The Dead Poets Journal</h3><p>Литературный журнал, три выпуска в год. Рубрики: The Poet’s Corner, Unwritten Stories, Between the Lines, The Artist’s Page, The Younger Voices, The Interview.</p></div>
+<div class="card"><h3>The Society Chronicles</h3><p>Авторский комикс. Первая серия: «Архив забытых историй». В школьной библиотеке находят книгу с незавершёнными историями, и каждая глава открывает новую загадку.</p></div>
+<div class="card"><h3>Сайт общества</h3><p>Журнал, архив работ, галерея, календарь событий. Модерация материалов, без персональных данных учащихся в открытом доступе.</p></div>
+<div class="card"><h3>Школьный стенд</h3><p>Вопрос месяца, миссия, автор месяца, литературное задание, The Lost Thoughts и объявления о встречах.</p></div>
+<div class="card"><h3>The Box of Unspoken Words</h3><p>Ящик для идей и работ. Все материалы проходят модерацию, о рисках сообщают ответственным взрослым.</p></div>
+</div>
+<h3 style="margin:56px 0 18px;font-size:2rem">Миссия месяца</h3>
+<div class="mission"><h3>Mission 001: See the Unseen</h3><p>На этой неделе обрати внимание на то, что обычно остаётся незамеченным: предмет, поступок, место или маленькую историю школьной жизни.</p><p>Покажи это как стихотворение, мини-рассказ, рисунок, комикс или фотоисторию (если есть разрешения).</p><p><b>Оценивается не «идеальность», а самостоятельность замысла и бережное отношение к теме.</b></p></div>
+</div></section>
+
+<section id="events"><div class="w">
+<h2>Год в событиях</h2>
+<p class="lead">Даты согласуются с администрацией школы.</p>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<section id="library"><div class="w">
+<h2>Библиотека и ресурсы</h2>
+<p class="lead">Фонд собирается из школьной библиотеки, книжного обмена и легальных цифровых источников.</p>
+<div class="chips" id="chips" role="group" aria-label="Фильтр"></div>
+<div class="grid" id="lib"></div>
+<div class="warn" id="lw"></div>
+</div></section>
+
+<section id="code"><div class="w">
+<h2>Кодекс участника</h2>
+<p class="lead">Название и ритуалы игровые. Общество действует открыто и по правилам школы.</p>
+<ol class="code">
+<li>Я уважаю право другого на собственное мнение и не унижаю за несогласие.</li>
+<li>Я мыслю самостоятельно, задаю вопросы и проверяю информацию.</li>
+<li>Я уважаю чужие работы и не присваиваю чужое авторство.</li>
+<li>Я участвую в совместной работе и выполняю договорённости.</li>
+<li>Я поддерживаю тех, кто только начинает творить или стесняется выступать.</li>
+<li>Я не использую название и символику общества для травли, давления или исключения.</li>
+<li>Я соблюдаю правила школы, безопасности и публикации материалов.</li>
+<li>Я помню: ценность общества определяется вкладом, уважением и готовностью учиться.</li>
+</ol>
+<p class="pledge">Я буду читать с любопытством, мыслить самостоятельно, создавать ответственно и относиться к другим с уважением.</p>
+</div></section>
+
+<section id="join"><div class="w">
+<h2>Вступить в общество</h2>
+<p class="lead">Заявка добровольная. Дальше: знакомство с подразделениями, небольшое творческое упражнение по желанию, членская карточка и рабочая тетрадь. Это демонстрационная форма: данные никуда не отправляются.</p>
+<form id="f">
+<label>Как к тебе обращаться<input required maxlength="60"></label>
+<label>Класс<select><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option></select></label>
+<label>Что тебе интересно<select multiple size="6" id="fs"></select></label>
+<label>Что ты хочешь открыть в обществе?<textarea rows="3" maxlength="400"></textarea></label>
+<button class="btn f" type="submit">Отправить заявку</button>
+</form>
+<div class="ok" id="ok" role="status"></div>
+</div></section>
+
+<footer>Среднее общеобразовательное учреждение №8 · Школьное внеурочное объединение · Проект рассчитан на ежегодное продолжение<br>© Общество мёртвых поэтов</footer>
+
+<script>
+var $=function(s){return document.querySelector(s)};
+var D=[["The Writers’ Chamber","Палата писателей","Поэзия, рассказы, эссе, пьесы, сценарии.","Авторские произведения для журнала и комикса."],
+["The Atelier","Художественная мастерская","Иллюстрация, дизайн, обложки, плакаты, персонажи.","Иллюстрации, обложки, афиши."],
+["The Theatre Society","Театральное общество","Актёрское мастерство, режиссура, инсценировка, сценическая речь.","Постановки, литературные вечера, спектакли для младших классов."],
+["The Editorial Office","Редакция","Журналистика, интервью, рецензии, корректура.","Журнал, статьи, материалы сайта."],
+["The Keepers of the Archive","Хранители архива","Литературный анализ, сравнительное чтение, исследование читательских интересов.","Обзоры, рекомендации, архив."],
+["The Fellowship","Братство наставников и организаторов","Мероприятия, наставничество, книжный обмен, социальные инициативы.","Школьные события и программы поддержки чтения."]];
+var h="";D.forEach(function(d,i){h+='<div><button class="dv" aria-expanded="false" aria-controls="d'+i+'"><strong>'+d[0]+'</strong><small>'+d[1]+'</small></button><div class="dvb" id="d'+i+'"><p><b>Чем занимаются:</b> '+d[2]+'</p><p><b>Результат:</b> '+d[3]+'</p></div></div>'});
+$("#dvs").innerHTML=h;
+document.querySelectorAll(".dv").forEach(function(b){b.onclick=function(){var o=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",o);b.nextElementSibling.classList.toggle("o",o)}});
+
+var S=[["The Gathering",5,"#7a1f2b","Открытие, приветствие, тема встречи."],["The Question",10,"#5b1a26","Проблемный или философский вопрос."],["The Reading",15,"#3d2a1a","Разбор фрагмента, картины, комикса или медиатекста."],["The Discussion",15,"#6b4a1c","Мнения, аргументы, другие точки зрения."],["The Workshop",20,"#7a1f2b","Практическое творчество в своём подразделении."],["The Mission",5,"#5b1a26","Задание или продолжение работы."],["The Archive",5,"#3d2a1a","Рефлексия и запись результатов."]];
+var b="";S.forEach(function(s,i){b+='<button style="flex:'+s[1]+';background:'+s[2]+'" aria-pressed="false" data-i="'+i+'">'+s[0].replace("The ","")+'<br>'+s[1]+' мин</button>'});
+$("#bar").innerHTML=b;
+function st(i){var s=S[i];$("#st").innerHTML="<h3>"+s[0]+" · "+s[1]+" мин</h3><p>"+s[3]+"</p>";document.querySelectorAll("#bar button").forEach(function(x,j){x.setAttribute("aria-pressed",j===i)})}
+document.querySelectorAll("#bar button").forEach(function(x){x.onclick=function(){st(+x.dataset.i)}});st(0);
+
+var Q=["Можно ли понять человека по одной детали его жизни?","Кто главный в истории: автор, рассказчик или читатель?","Когда герой прав, даже если нарушает правило?","Что теряется при переводе, а что только появляется?","Может ли место действия быть героем?","Нужно ли дописывать чужую незаконченную историю?","Чем вымысел отличается от обмана?"];
+var qi=-1;$("#qb").onclick=function(){var n;do{n=Math.floor(Math.random()*Q.length)}while(n===qi);qi=n;$("#qt").textContent=Q[n]};
+
+var P=[
+["Season I · Пробуждение","сентябрь–октябрь",[
+["Открытие общества","Уитмен, «О я! О жизнь!» (фрагмент)","Первая страница личной тетради; правило уважительного спора."],
+["Истории разных культур","Таджикские, русские сказки, Гримм, «Тысяча и одна ночь»","Карта повторяющихся мотивов без стереотипов."],
+["Что делает текст детской или подростковой литературой?","«Маленький принц», «Алиса», «Матильда»","Карточка «Кому адресована эта история и почему?»"],
+["Герои и антигерои","Пушкин, «Капитанская дочка»; Диккенс, «Оливер Твист»","Карточка героя: желание, страх, выбор, последствия."],
+["Искусство повествования","Чехов, «Хамелеон»; О. Генри, «Дары волхвов»","Одно событие от лица двух героев."],
+["Место и атмосфера","Гоголь, Пушкин «Метель», Садриддин Айни","Визуальная карта места действия."],
+["Поэзия и художественный образ","Пушкин, Лермонтов «Парус», Рудаки, Хайям","Короткий текст по картине или воспоминанию."],
+["Моральный выбор в литературе","Толстой, «После бала»; Чехов, «Толстый и тонкий»","Дискуссия и альтернативный финал."],
+["Конференция любимых книг","«Хоббит», «Дети капитана Гранта», таджикские авторы","2–3-минутная рекомендация книги; выставка «Books That Shape Us»."]]],
+["Season II · Создание миров","ноябрь–декабрь",[
+["Обложка как визуальный рассказ","Мэри Шелли, «Франкенштейн»","Новая обложка без пересказа сюжета."],
+["Иллюстрированная книга","Сендак, Силверстайн, Шон Тэн «Прибытие»","История из 4–6 кадров почти без слов."],
+["От страницы к экрану","Толкин, «Хоббит»; Кэрролл","Таблица: что сохранено, что изменено."],
+["Адаптация: что и почему меняется?","Даль, «Матильда»; Льюис, «Нарния»","Короткая сцена по мотивам."],
+["Комикс и графический роман","Шон Тэн; «Маус» (только старшая группа)","Герой, конфликт, раскадровка из 6–8 кадров."],
+["Цифровое повествование","Кэрролл; Брэдбери","Интерактивная история в Twine."],
+["Книжный трейлер и подкаст","«Маленький принц», О. Генри","Сценарий на 60–90 секунд без спойлеров."],
+["Медиаграмотность и вымысел","Оруэлл, «Скотный двор» (старшая группа)","Факт, мнение или вымысел? Проверка источников."],
+["Литература, ИИ и авторство","Шелли; рассказы Азимова о роботах","Проверка ответа ИИ по первоисточнику."]]],
+["Season III · Познание себя и мира","январь–март",[
+["Язык и культурная идентичность","Айни, «Одина»; Айтматов, «Белый пароход»","Сравнение оригинала и перевода."],
+["Фольклор без границ","Таджикские и русские сказки","Общий мотив против национальной особенности."],
+["Стереотипы и роли","Остин; Харпер Ли (старшая группа)","Как текст поддерживает или критикует стереотип."],
+["Дом, миграция и принадлежность","Шон Тэн, Достоевский, Айтматов «Первый учитель»","Карта дома героя; личные истории только добровольно."],
+["Разнообразие и инклюзия","Паласио, «Чудо»","Принципы уважительного общения."],
+["Человек и природа","Джек Лондон, Сетон-Томпсон, Паустовский","Небольшая выполнимая школьная экоинициатива."],
+["Эмпатия через чтение","О. Генри, Паласио","Внутренний монолог второго персонажа."],
+["Свобода творчества и ответственность","Шелли; Брэдбери «451°» (старшая группа)","Запрет, редакторское решение или этическая критика?"],
+["Сравнительная конференция","Айни, Пушкин, Айтматов, Сент-Экзюпери, Остин","Командные презентации: дом, выбор, свобода, природа."]]],
+["Season IV · Наследие","апрель–май",[
+["Что читают школьники?","Простые школьные исследования","Исследовательский вопрос."],
+["Основы исследовательских методов","Примеры нейтральных и наводящих вопросов","Добровольная анонимная анкета."],
+["Читательское сообщество школы","Обезличенные ответы участников","Диаграммы и осторожные выводы."],
+["Проектирование литературной инициативы","Примеры книжных клубов и фестивалей","Проблема, аудитория, цель, действия, результат."],
+["Управление культурным проектом","Зинссер, «Как писать хорошо»","График, роли, ресурсы; расходы согласуются со школой."],
+["Редакционная мастерская","Литературные журналы и альманахи","Номер журнала: корректура, подписи, согласия."],
+["Коммуникация и продвижение чтения","Рецензии и кампании по чтению","Афиша или кампания с понятным призывом."],
+["Подготовка фестиваля","Работы участников","Репетиция, выставка, распределение ролей."],
+["Reading Beyond Borders Festival","Сборник года, отчёт, рефлексия","Итоги, чтения, выставка, обратная связь."]]]];
+var n=0,tb="";P.forEach(function(s,i){tb+='<button role="tab" aria-selected="'+(i==0)+'" data-i="'+i+'">'+s[0]+'</button>'});$("#tabs").innerHTML=tb;
+var num=[];P.forEach(function(s){num.push(n);n+=s[2].length});
+function sea(i){var s=P[i],h='<p style="color:var(--gold)">'+s[1]+'</p>';s[2].forEach(function(m,j){h+='<details class="mt"><summary><i>'+(num[i]+j+1)+'</i>'+m[0]+'</summary><div><p><b>Читаем:</b> '+m[1]+'</p><p><b>Делаем:</b> '+m[2]+'</p></div></details>'});$("#ml").innerHTML=h;document.querySelectorAll("#tabs button").forEach(function(x,k){x.setAttribute("aria-selected",k===i)})}
+document.querySelectorAll("#tabs button").forEach(function(x){x.onclick=function(){sea(+x.dataset.i)}});sea(0);
+
+var E=[["Сентябрь","The First Gathering","Открытие общества, правила, формирование подразделений."],["Октябрь","Books That Shape Us","Выставка книг и читательских рекомендаций."],["Декабрь","Books on Screen Festival","Книги и экранизации, короткие ученические работы."],["Декабрь","First Journal Release","Презентация первого выпуска журнала."],["Февраль","Stories, Cultures and Identities","Конференция и межкультурные проекты."],["Март","Stories for Little Hearts","Чтения и сценки для младших школьников."],["Апрель","Young Authors and Artists Exhibition","Выставка текстов, иллюстраций, плакатов и комиксов."],["Май","Reading Beyond Borders Festival","Итоговый фестиваль: журнал, комикс, сайт, результаты года."]];
+$("#tl").innerHTML=E.map(function(e){return"<div><span>"+e[0]+"</span><h3>"+e[1]+"</h3><p>"+e[2]+"</p></div>"}).join("");
+
+var L={"Коллекции":[["CL","The Classics","Русская, мировая и европейская классика."],["YV","The Young Voices","Детская и подростковая литература, графические истории."],["EC","The Eastern Collection","Таджикская литература, Рудаки, Хайям, авторы Центральной Азии."],["AR","The Art Collection","Альбомы живописи, дизайн, фотография."],["PH","The Philosophy Shelf","Адаптированные тексты по этике и аргументации."],["MA","The Media Archive","Комиксы, подкасты, трейлеры и проекты участников."]],
+"Картины":[["ВГ","Ван Гог, «Звёздная ночь»","Показывает ли художник мир или переживание мира?"],["ФР","Фридрих, «Странник над морем тумана»","Что видит герой и чего не знает зритель?"],["ХП","Хоппер, «Полуночники»","Какие истории скрыты в деталях?"],["МГ","Магритт, «Сын человеческий»","Что скрывает предмет перед лицом?"],["ДЛ","Дали, «Постоянство памяти»","Почему время изображено именно так?"],["БХ","Бехзод, миниатюра","Визуальное повествование Востока; подпись брать из музейной карточки."]],
+"Фильмы":[["Ч","«Чудо» (2017)","Эмпатия, школьная среда, принятие различий."],["ВЛ","«ВАЛЛ·И» (2008)","Экология, технологии, ответственность."],["МВ","«Мальчик, который обуздал ветер»","Образование, изобретательство, настойчивость."],["ХВ","«Хранитель времени» (2011)","История кино и роль искусства."],["ГЛ","«Головоломка» (2015)","Как искусство показывает эмоции."]],
+"Инструменты":[["Gu","Project Gutenberg","Тексты в общественном достоянии; проверять статус в своей стране."],["TE","TED-Ed","Короткие видео и учебные задания."],["GA","Google Arts & Culture","Виртуальные музеи и выставки."],["Cv","Canva","Обложки, плакаты, инфографика."],["Tw","Twine","Интерактивные нелинейные истории."],["Au","Audacity","Запись и монтаж подкастов."]]};
+var cur="Коллекции";
+function lib(){$("#chips").innerHTML=Object.keys(L).map(function(k){return'<button aria-pressed="'+(k===cur)+'">'+k+'</button>'}).join("");
+$("#lib").innerHTML=L[cur].map(function(x){return'<div class="card art"><i>'+x[0]+'</i><div><h3 style="font-size:1.35rem">'+x[1]+'</h3><p>'+x[2]+'</p></div></div>'}).join("");
+$("#lw").style.display=cur==="Фильмы"?"block":"none";
+$("#lw").textContent="Показывают 2–5 минут выбранной сцены после предварительного просмотра педагогом. «Общество мёртвых поэтов» затрагивает тему самоубийства, а «Добытчица» — войну и насилие: их не включают автоматически для всех возрастов.";
+document.querySelectorAll("#chips button").forEach(function(x){x.onclick=function(){cur=x.textContent;lib()}})}lib();
+
+$("#fs").innerHTML=D.map(function(d){return"<option>"+d[1]+"</option>"}).join("");
+$("#f").onsubmit=function(e){e.preventDefault();var o=$("#ok");o.style.display="block";o.textContent="Заявка принята. Хранитель спросит: «Что мы ищем?» Ответ у тебя уже есть: собственный голос."; $("#f").reset()};
+var t=$("#th"),r=document.documentElement;
+t.onclick=function(){var dark=getComputedStyle(r).getPropertyValue("--bg").trim()==="#120b0c";r.setAttribute("data-theme",dark?"light":"dark")};
+</script>
+</body>
+</html>
